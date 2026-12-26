@@ -39,8 +39,9 @@ Financial institutions face significant challenges in identifying loan applicant
 * **Predefined SQL Query Runner:** Execute all 20 business SQL queries directly from the UI and view real-time tabular results.
 
 ## 💡 Key Business Insights
-* *(Add your actual findings here after running EDA, e.g., "Repeater clients have a higher approval rate compared to New clients.")*
-* *(e.g., "Cash loans represent the highest volume of refused applications due to higher requested credit amounts.")*
+*  **Risk vs. Operational Delay:** Large loans ($358K+) fail due to credit risk, while small loans ($6.9K avg) fail due to approval delays (cancellations).
+    * **Safe Growth Engine:** Low-ticket POS Consumer loans onboard new borrowers safely, while Cash X-Sell drives profit from proven repeaters.
+    * **Collection Risk:** 84.4% rely on manual bank cash payments; auto-debit adoption is under 0.52%.
 
 ## 🚀 How to Run the Project Locally
 1. **Clone the repository:**
