@@ -55,7 +55,7 @@ Financial institutions face significant challenges in identifying loan applicant
    ```
 3. **Setup MySQL Database:**
    * Create a database named `credit_risk_db` and import the cleaned dataset into the `loan_data` table.
-   * Update your MySQL credentials in `sql_analysis.ipnybss`.
+   * Update your MySQL credentials in `sql_analysis.ipynb`.
 4. **Run the Streamlit App:**
    ```bash
    streamlit run streamlitee.py
