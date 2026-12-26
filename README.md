@@ -21,8 +21,8 @@ Financial institutions face significant challenges in identifying loan applicant
 ├── sql/
 │   ├── schema.sql                                              # MySQL table creation script
 │   └── 20_analytical_queries.sql                               # 20 Business & Financial SQL queries
-├── i.py                                                        # Main Streamlit Web Application
-├── requirements.txt               # Required Python libraries
+├── streamlitee.py                                                        # Main Streamlit Web Application
+├── requirements.tx               # Required Python libraries
 └── README.md                      # Project documentation
 ```
 
@@ -57,5 +57,5 @@ Financial institutions face significant challenges in identifying loan applicant
    * Update your MySQL credentials in `sql_analysis.ipnybss`.
 4. **Run the Streamlit App:**
    ```bash
-   streamlit run i.py
+   streamlit run streamlitee.py
    ```
